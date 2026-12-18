@@ -59,6 +59,15 @@
       text-decoration: none;
       cursor: pointer;
     }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+    }
+    .brand-logo {
+      height: 42px;       /* ajustez selon la hauteur souhaitée */
+      width: auto;        /* garde les proportions sans déformer */
+      display: block;
+    }
     .brand span { color: var(--gold); }
     nav {
       display: flex;
@@ -610,7 +619,9 @@
 <body>
   <header>
     <div class="nav-wrap">
-      <a class="brand" onclick="navigate('home')">Nadine Pinceau<span>.</span></a>
+      <a class="brand" onclick="navigate('home')">
+        <img src="asignature.png" alt="Nom de l'Artiste" class="brand-logo" />
+      </a>
       <nav>
         <button data-nav="about" onclick="navigate('about')">About</button>
         <button data-nav="home" class="active" onclick="navigate('home')">Accueil</button>
@@ -624,9 +635,9 @@
     <!-- HOME VIEW -->
     <section id="view-home" class="view active">
       <div class="hero">
-        <img src="Flamingos.jpg" alt="" class="hero-bg" />
-        <div class="hero-overlay">
-          <img src="asignature.png" alt="Nom de l'Artiste" class="hero-overlay-img" />
+        <div class="hero-placeholder">
+          <strong>Nadine Pinceau</strong>
+          <span>Flamingos.jpg</span>
         </div>
       </div>
 
