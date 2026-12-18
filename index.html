@@ -1109,9 +1109,13 @@
       const wrap = document.getElementById("home-categories");
       wrap.innerHTML = categories.map(cat => {
         const count = artworks.filter(a => a.category === cat.id).length;
+        const preview = cat.image
+          ? `<img src="${cat.image}" alt="${cat.label}" loading="lazy" />`
+          : `Aperçu ${cat.label} — à ajouter`;
+    
         return `
           <button class="category-card" onclick="navigate('work', '${cat.id.replace(/'/g, "\\'")}')">
-            <div class="category-frame">Aperçu ${cat.label} — à ajouter</div>
+            <div class="category-frame">${preview}</div>
             <div class="category-meta">
               <span class="category-name">${cat.label}</span>
               <span class="category-count">${count} œuvres</span>
