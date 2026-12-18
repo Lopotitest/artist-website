@@ -109,21 +109,16 @@
     /* Hero (Home) */
     .hero {
       width: 100%;
-      height: 92vh;
       background: linear-gradient(135deg, var(--prussian) 0%, #172330 55%, var(--wine) 100%);
       position: relative;
       overflow: hidden;
     }
     
     .hero-bg {
-      position: relative;
-      inset: 0;
+      position: relative; /* replaces absolute inset pinning */
       width: 100%;
-      height: auto;
-      max-height: 92vh;
-      object-fit: contain; /* fine for the backdrop */
+      height: auto;     /* replaces fixed height */
       display: block;
-      margin: 0 auto;
     }
     
     .hero-overlay {
