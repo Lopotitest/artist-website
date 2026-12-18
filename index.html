@@ -583,12 +583,12 @@
 <body>
   <header>
     <div class="nav-wrap">
-      <a class="brand" onclick="navigate('home')">Nom de l'Artiste<span>.</span></a>
+      <a class="brand" onclick="navigate('home')">Nadine Pinceau<span>.</span></a>
       <nav>
+        <button data-nav="about" onclick="navigate('about')">About</button>
         <button data-nav="home" class="active" onclick="navigate('home')">Accueil</button>
         <button data-nav="work" onclick="navigate('work')">Work</button>
         <button data-nav="available" onclick="navigate('available')">Available</button>
-        <button data-nav="about" onclick="navigate('about')">About</button>
       </nav>
     </div>
   </header>
@@ -597,9 +597,9 @@
     <!-- HOME VIEW -->
     <section id="view-home" class="view active">
       <div class="hero">
-        <div class="hero-placeholder">
-          <strong>Nom de l'Artiste</strong>
-          <span>Image principale — à ajouter</span>
+        <img src="Flamingos.jpg" alt="" class="hero-bg" />
+        <div class="hero-overlay">
+          <img src="images/hero-overlay.png" alt="Nom de l'Artiste" class="hero-overlay-img" />
         </div>
       </div>
 
