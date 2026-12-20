@@ -410,6 +410,8 @@
     }
     .portrait-box {
       aspect-ratio: 4 / 5;
+      width: 100%;
+      max-width: 420px;      /* caps how big the portrait gets on wide screens */
       background: var(--surface);
       border: 1px solid var(--border);
       display: flex;
@@ -419,6 +421,17 @@
       font-size: 0.76rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
+      overflow: hidden;
+      justify-self: center;  /* centers it inside the left column if narrower than the column */
+    }
+    
+    .portrait-box img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;   /* keeps the whole photo visible with clean breathing room */
+      display: block;
     }
     .about-text h2 {
       font-family: var(--font-serif);
